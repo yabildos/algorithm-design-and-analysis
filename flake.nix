@@ -25,7 +25,6 @@
             ]
           ))
           ruff
-          pyright
           just
         ];
       };
