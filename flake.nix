@@ -24,6 +24,7 @@
               matplotlib
             ]
           ))
+          pyright
           ruff
           just
         ];
